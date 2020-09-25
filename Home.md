@@ -40,7 +40,7 @@ moodSing is a music application that applies the user's current location to dete
 # API's
 ### Weather: api.weather.gov
 
-### Music Content/Playlist and info: Spotify Wev API
+### Music Content/Playlist and info: Spotify Web API
 
 ### Location info (lat/long): https://developer.mozilla.org/en-US/docs/Web/API/Geolocation_API
 
