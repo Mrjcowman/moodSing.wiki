@@ -1,11 +1,14 @@
 Welcome to the moodSing wiki!
 
 
-# moodSing
+# About moodSing:
 
-moodSing is a weather app that uses the user's current location to determine weather conditions then play music to fit the current weather. The user can also input their current mood and the site will play music according to their mood. These features bypass the need for users to explain their mood as well as introducing new genres of music to users.
+moodSing is a music application that applies the user's current location to determine weather conditions, then produces a matching theme and music to fit the current weather. The user can also toggle their current mood and preferred genre, and the app will produce a playlist incorporating all three categories of input. These features bypass the need for users to explain their mood as well as introducing new genres of music to users.
+
+
 
 # Roles
+
 ## Front End 
     - Katie Dickson 
     - Ismahan Jamea
@@ -13,10 +16,16 @@ moodSing is a weather app that uses the user's current location to determine wea
     - Jacob Cowan - Git Master
     - Andrew Crow - Project Manager
     - Robert Dalton
+
+
+
 # Typography
 ### font-family: 'Poiret One', cursive;
 
+
+
 # Visuals
+
 ## Initial Desktop Wireframe
 ![Wire Frame Desktop one](https://raw.githubusercontent.com/Mrjcowman/moodSing/dev/images/desktop1.png)
 ## After User Input Desktop Wireframe
@@ -34,6 +43,9 @@ moodSing is a weather app that uses the user's current location to determine wea
 ### Music Content/Playlist and info: Spotify Wev API
 
 ### Location info (lat/long): https://developer.mozilla.org/en-US/docs/Web/API/Geolocation_API
+
+
+
 
 # Color Scheme
 Main color scheme: .maincolortheme_moodsinglogo-1-hex { color: #B0B7BF; } .maincolortheme_moodsinglogo-2-hex { color: #022340; } .maincolortheme_moodsinglogo-3-hex { color: #64798C; } .maincolortheme_moodsinglogo-4-hex { color: #A6A160; } .maincolortheme_moodsinglogo-5-hex { color: #F2DC6D; }
